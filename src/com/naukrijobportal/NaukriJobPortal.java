@@ -4,7 +4,7 @@ import java.util.Scanner;
 
 public class NaukriJobPortal {
 	public static void main(String[] args) {
-		System.out.println("Naukri Job Portal");
+		System.out.println("============Naukri Job Portal============");
 		Scanner sc=new Scanner(System.in);
 		System.out.print("Hello i am ");
 		String name=sc.nextLine();
