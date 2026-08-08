@@ -66,7 +66,15 @@ Displays whether the candidate is eligible for the job based on all the given cr
 7. Enter the programming language.
 8. View the final eligibility result.
 
-## 💻 Sample Output
+## 📷 Program Output
+
+### Screenshot 1
+
+![Program Output](output3.png)
+
+## 👩‍💻 Author
+Venkata Lakshmi Veerisetty
+
 
 
 java
