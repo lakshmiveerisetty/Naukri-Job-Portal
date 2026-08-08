@@ -76,7 +76,3 @@ Displays whether the candidate is eligible for the job based on all the given cr
 Venkata Lakshmi Veerisetty
 
 
-
-java
-
-Ok you are eligible
