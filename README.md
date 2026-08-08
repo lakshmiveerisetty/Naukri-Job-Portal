@@ -70,7 +70,7 @@ Displays whether the candidate is eligible for the job based on all the given cr
 
 ### Screenshot 1
 
-![Program Output](output3.png)
+![Program Output](output4.png)
 
 ## 👩‍💻 Author
 Venkata Lakshmi Veerisetty
